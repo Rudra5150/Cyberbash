@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Bash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .p2-img-stack {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .p2-img-stack img {
+      width: 100%;
+      flex: 1;
+      object-fit: cover;
+      display: block;
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      filter: brightness(0.85) saturate(1.1);
+    }
+    .p2-img-stack img:hover {
+      filter: brightness(1) saturate(1.3);
+      flex: 1.15;
+    }
+    .p2-img-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 0.5rem 1rem;
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--neon-cyan);
+      background: linear-gradient(0deg, rgba(6,10,24,0.85) 0%, transparent 100%);
+      pointer-events: none;
+    }
+    #page3 .zz-visual-inner {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 0;
+      animation: none;
+      background: none;
+      border: none;
+      overflow: hidden;
+      transform: none;
+      top: 0;
+      left: 0;
+    }
+    #page3 .zz-visual-inner img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 0;
+      filter: brightness(0.8) saturate(1.2);
+      transition: filter 0.4s ease;
+    }
+    #page3 .zz-visual:hover .zz-visual-inner img {
+      filter: brightness(1) saturate(1.4);
+    }
+    .portrait-card-image {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 4px 4px 0 0;
+      display: block;
+      filter: brightness(0.85) saturate(1.1);
+      transition: all 0.4s ease;
+    }
+    .criteria-card.portrait-card {
+      padding: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .criteria-card.portrait-card:hover .portrait-card-image {
+      filter: brightness(1) saturate(1.3);
+    }
+    .portrait-card-body {
+      padding: 1.25rem 1.5rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      flex: 1;
+    }
+    .bento-box-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      filter: brightness(0.45) saturate(1.1);
+      z-index: 0;
+      transition: filter 0.4s ease;
+    }
+    .bento-box:hover .bento-box-img {
+      filter: brightness(0.55) saturate(1.3);
+    }
+    .bento-box .bento-tag,
+    .bento-box .bento-heading,
+    .bento-box .bento-sub,
+    .bento-box .bento-stat {
+      position: relative;
+      z-index: 1;
+    }
+    .bento-box-a .bento-tag { color: var(--neon-cyan); }
+  </style>
+</head>
+<body>
+
+  <section class="section" id="page1">
+    <div class="p1-content">
+      <span class="p1-eyebrow">Cyber bash 2026</span>
+      <h1 class="p1-title">Tourism in jabalpur</h1>
+      <p class="p1-subtitle">Explore India &mdash; Madhya Pradesh</p>
+      <a href="#page2" class="enter-link" aria-label="Enter the site">
+        Enter &rarr;
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="page2">
+    <div class="split-container">
+      <div class="split-left">
+        <div class="p2-img-stack">
+          <div style="position:relative;flex:1;overflow:hidden;">
+            <img src="photos/bheda ghat.avif" alt="Bhedaghat marble rocks on the Narmada River" />
+            <span class="p2-img-caption">Bhedaghat · Marble Rocks</span>
+          </div>
+          <div style="position:relative;flex:1;overflow:hidden;">
+            <img src="photos/madan mahal.jpg" alt="Madan Mahal Fort perched on rocky hillside" />
+            <span class="p2-img-caption">Madan Mahal Fort</span>
+          </div>
+        </div>
+      </div>
+      <div class="split-right">
+        <span class="p2-eyebrow">Natural Wonder</span>
+        <h2 class="p2-heading">Bhedaghat</h2>
+        <p class="p2-subheading">The Valley of Marble Magic</p>
+        <p class="p2-para">Bhedaghat is one of central India's most breathtaking natural spectacles — a dramatic gorge where the sacred Narmada River carves its way through towering cliffs of dazzling white marble. The canyon walls, rising up to 100 feet, shimmer and shift colour from ivory to rose gold as sunlight moves across them, creating a scene that feels almost otherworldly.</p>
+        <p class="p2-para">A moonlit boat ride through the marble gorge is considered one of the most romantic and serene experiences in all of India — the pale rock glows silver under the night sky, and the silence is broken only by the gentle lap of river water. Bhedaghat is also home to the iconic Dhuandhar Waterfall, where the Narmada thunders over basalt rocks in a magnificent cascade of white mist and roaring power.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="page3">
+    <div class="zigzag-wrapper">
+      <div class="zz-row">
+        <div class="zz-text">
+          <span class="zz-num">01</span>
+          <h3>Balancing Rock of Jabalpur</h3>
+          <p>One of nature's most astonishing feats of engineering — a massive granite boulder perched impossibly on a sloped surface, defying gravity for millions of years. This geological marvel, located near Madan Mahal, has withstood countless earthquakes including the devastating 1997 Jabalpur quake without budging an inch. It stands as a testament to the ancient volcanic forces that shaped this remarkable landscape.</p>
+        </div>
+        <div class="zz-visual">
+          <div class="zz-visual-inner">
+            <img src="photos/balancing rock.jpeg" alt="The famous Balancing Rock of Jabalpur" />
+          </div>
+        </div>
+      </div>
+      <div class="zz-row">
+        <div class="zz-visual">
+          <div class="zz-visual-inner">
+            <img src="photos/nidan-waterfall-jabalpur.jpg" alt="Nidan Waterfall cascading through lush forest" />
+          </div>
+        </div>
+        <div class="zz-text">
+          <span class="zz-num">02</span>
+          <h3>Nidan Waterfall</h3>
+          <p>Tucked deep within the verdant forests on the outskirts of Jabalpur, Nidan Waterfall is a pristine gem known only to locals and adventurous travellers. The falls plunge gracefully over mossy rocks into a crystal-clear natural pool below, surrounded by a canopy of lush tropical trees. During the monsoon season, the waterfall transforms into a roaring torrent of white water, making it one of the most awe-inspiring sights in the region.</p>
+          <a href="#page4" class="next-section-link" aria-label="Navigate to next section">
+            Next Section &#8627;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="page5">
+    <div class="p5-header">
+      <span class="p5-label">Explore More</span>
+      <h2>Hidden Gems of Jabalpur</h2>
+    </div>
+    <div class="bento-grid">
+      <div class="bento-box bento-box-a" role="region" aria-label="Bargi Dam">
+        <img src="photos/bARGI DAM.avif" alt="Bargi Dam reservoir at sunrise" class="bento-box-img" />
+        <span class="bento-tag">Reservoir</span>
+        <div style="margin-top: auto; position:relative; z-index:1;">
+          <div class="bento-stat">1,470 km²</div>
+          <h4 class="bento-heading">Bargi Dam</h4>
+          <p class="bento-sub">The majestic Bargi Dam on the Narmada River spans a vast reservoir, offering stunning sunrises, boating, and a tranquil escape into open skies and shimmering water.</p>
+        </div>
+      </div>
+      <div class="bento-box bento-box-b" role="region" aria-label="Dumna Nature Reserve">
+        <img src="photos/dumna nature park.png" alt="Dumna Nature Reserve lush green landscape" class="bento-box-img" />
+        <div style="position:relative;z-index:1;">
+          <span class="bento-tag">Eco Park</span>
+          <h4 class="bento-heading" style="margin-top: 0.75rem;">Dumna Nature Reserve</h4>
+          <p class="bento-sub">Jabalpur's premier wildlife and nature park — a verdant expanse teeming with leopards, deer, exotic birds, and dense forest trails perfect for nature walks and wildlife photography.</p>
+        </div>
+        <div style="position:relative;z-index:1;">
+          <div class="bento-stat">1079 ha</div>
+          <p class="bento-sub">Protected Forest Area</p>
+        </div>
+      </div>
+      <div class="bento-box bento-box-c" role="region" aria-label="Chausath Yogini Temple">
+        <img src="photos/Chausath-Yogini-Temple.webp" alt="Chausath Yogini Temple ancient circular structure" class="bento-box-img" />
+        <span class="bento-tag">Heritage Temple</span>
+        <h4 class="bento-heading" style="margin-top: auto; position:relative; z-index:1;">Chausath Yogini Temple</h4>
+        <p class="bento-sub" style="position:relative;z-index:1;">A 10th-century open-air circular temple dedicated to 64 divine Yoginis — one of India's rarest and most architecturally unique sacred sites, perched atop a rocky hill with panoramic views.</p>
+      </div>
+      <div class="bento-box bento-box-d" role="region" aria-label="Kachnar City Shiva Temple">
+        <img src="photos/kachnar-city-shiva-temple-jabalpur-1.jpg" alt="Kachnar City 76-foot Lord Shiva statue" class="bento-box-img" />
+        <span class="bento-tag">Spiritual Site</span>
+        <h4 class="bento-heading" style="margin-top: auto; position:relative; z-index:1;">Kachnar Shiva Temple</h4>
+        <p class="bento-sub" style="position:relative;z-index:1;">Home to a breathtaking 76-foot Lord Shiva statue — one of the tallest in India — with a cave temple inside depicting the 12 Jyotirlingas, drawing pilgrims and visitors from across the nation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="page5b">
+    <div class="p4-header">
+      <span class="p4-label">References &amp; Resources</span>
+      <h2>Explore Further</h2>
+    </div>
+    <div class="card-grid" style="max-width:900px;">
+      <div class="criteria-card" role="article">
+        <div class="card-icon-badge">01</div>
+        <h3 class="card-title">MP Tourism</h3>
+        <p class="card-body">The official Madhya Pradesh Tourism portal — your gateway to curated travel guides, government-approved tour packages, accommodation listings, and festival calendars covering every corner of the state including Jabalpur's finest attractions.</p>
+        <div class="ref-links">
+          <a href="https://mpstdc.com/destinations/Jabalpur" class="ref-link-item" target="_blank" rel="noopener">MP Tourism — Jabalpur</a>
+          <a href="https://www.mptourism.com/destination-bhedaghat.php" class="ref-link-item" target="_blank" rel="noopener">MP Tourism — Bhedaghat</a>
+        </div>
+      </div>
+      <div class="criteria-card" role="article">
+        <div class="card-icon-badge">02</div>
+        <h3 class="card-title">Wikipedia</h3>
+        <p class="card-body">Comprehensive encyclopaedic entries on Jabalpur and its iconic landmarks — covering history, geography, culture, demographics, and detailed write-ups on every major tourist destination from Bhedaghat to the Chausath Yogini Temple.</p>
+        <div class="ref-links">
+          <a href="https://en.wikipedia.org/wiki/Jabalpur" class="ref-link-item" target="_blank" rel="noopener">Wikipedia — Jabalpur</a>
+          <a href="https://en.wikipedia.org/wiki/Bhedaghat" class="ref-link-item" target="_blank" rel="noopener">Wikipedia — Bhedaghat</a>
+        </div>
+      </div>
+      <div class="criteria-card" role="article">
+        <div class="card-icon-badge">03</div>
+        <h3 class="card-title">Incredible India</h3>
+        <p class="card-body">India's official tourism platform, showcasing Jabalpur as one of central India's most culturally rich and naturally stunning destinations — featuring curated itineraries, travel tips, and breathtaking visual galleries of the Narmada valley.</p>
+        <div class="ref-links">
+          <a href="https://www.incredibleindia.gov.in" class="ref-link-item" target="_blank" rel="noopener">Incredible India</a>
+          <a href="https://www.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/madhya-pradesh.html" class="ref-link-item" target="_blank" rel="noopener">Incredible India — MP</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="page6">
+    <div class="p6-header">
+      <span class="p6-label">Groq AI Engine</span>
+      <h2>LPU Chat Terminals</h2>
+      <span class="p6-label">get your API key from:</span>
+    <a href="https://console.groq.com/keys" class="ref-link-item" role="listitem" target="_blank" rel="noopener">
+    Api Key
+    </a>
+    </div>
+    <div class="dashboard-frame" role="application" aria-label="Groq AI Chatbot Interface">
+      <div class="dash-topbar">
+        <div class="dash-dot dash-dot-1"></div>
+        <div class="dash-dot dash-dot-2"></div>
+        <div class="dash-dot dash-dot-3"></div>
+        <div class="dash-urlbar">https://api.groq.com/v1/chat/completions</div>
+      </div>
+      <div class="dash-layout">
+        <aside class="dash-sidebar" aria-label="Groq Hardware Models">
+          <div class="dash-nav-item active">GPT-OSS 120B</div>
+          <div class="dash-nav-item">Mixtral 8x7B</div>
+          <div class="dash-nav-item">LPU Hardware</div>
+          <div class="dash-nav-item">System Status</div>
+        </aside>
+        <div class="dash-main">
+          <div class="tab-bar" role="tablist" aria-label="Chat Sessions">
+            <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-panel-1" data-tab="tab-panel-1">
+              Terminal 01
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-2" data-tab="tab-panel-2">
+              Terminal 02
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-3" data-tab="tab-panel-3">
+              Terminal 03
+            </button>
+          </div>
+          <div class="tab-panels">
+            <div class="tab-panel active" id="tab-panel-1" role="tabpanel">
+              <div class="chat-container">
+                <div class="api-key-wrapper" style="padding: 0.5rem 1rem; background: rgba(217, 70, 239, 0.05); border-bottom: 1px solid rgba(6, 182, 212, 0.12); display: flex; gap: 0.5rem; align-items: center;">
+                  <span style="font-family: 'Orbitron', sans-serif; font-size: 0.6rem; color: var(--neon-cyan); white-space: nowrap;">API KEY:</span>
+                  <input type="password" id="groq-key-1" placeholder="Paste gsk_ key here..." style="flex: 1; background: rgba(11, 15, 25, 0.6); border: 1px solid rgba(6, 182, 212, 0.2); border-radius: 3px; padding: 0.2rem 0.5rem; font-size: 0.75rem; color: white;" />
+                </div>
+                <div class="chat-messages" id="chat-messages-1">
+                  <div class="chat-bubble system">
+                    <span class="chat-meta">Groq LPU System Log</span>
+                    <p>Connected to Groq Inference Engine. Enter a prompt below.</p>
+                  </div>
+                </div>
+                <div class="chat-input-area">
+                  <input type="text" id="chat-input-1" placeholder="Ask AI anything..." class="chat-input" />
+                  <button class="chat-send-btn" onclick="sendGroqMessage(1)">Send</button>
+                </div>
+              </div>
+            </div>
+            <div class="tab-panel" id="tab-panel-2" role="tabpanel">
+              <div class="chat-container">
+                <div class="api-key-wrapper" style="padding: 0.5rem 1rem; background: rgba(217, 70, 239, 0.05); border-bottom: 1px solid rgba(6, 182, 212, 0.12); display: flex; gap: 0.5rem; align-items: center;">
+                  <span style="font-family: 'Orbitron', sans-serif; font-size: 0.6rem; color: var(--neon-cyan); white-space: nowrap;">API KEY:</span>
+                  <input type="password" id="groq-key-2" placeholder="Paste gsk_ key here..." style="flex: 1; background: rgba(11, 15, 25, 0.6); border: 1px solid rgba(6, 182, 212, 0.2); border-radius: 3px; padding: 0.2rem 0.5rem; font-size: 0.75rem; color: white;" />
+                </div>
+                <div class="chat-messages" id="chat-messages-2">
+                  <div class="chat-bubble system">
+                    <span class="chat-meta">Groq LPU System Log</span>
+                    <p>Connected to Groq Inference Engine. Enter a prompt below.</p>
+                  </div>
+                </div>
+                <div class="chat-input-area">
+                  <input type="text" id="chat-input-2" placeholder="Ask AI anything..." class="chat-input" />
+                  <button class="chat-send-btn" onclick="sendGroqMessage(2)">Send</button>
+                </div>
+              </div>
+            </div>
+            <div class="tab-panel" id="tab-panel-3" role="tabpanel">
+              <div class="chat-container">
+                <div class="api-key-wrapper" style="padding: 0.5rem 1rem; background: rgba(217, 70, 239, 0.05); border-bottom: 1px solid rgba(6, 182, 212, 0.12); display: flex; gap: 0.5rem; align-items: center;">
+                  <span style="font-family: 'Orbitron', sans-serif; font-size: 0.6rem; color: var(--neon-cyan); white-space: nowrap;">API KEY:</span>
+                  <input type="password" id="groq-key-3" placeholder="Paste gsk_ key here..." style="flex: 1; background: rgba(11, 15, 25, 0.6); border: 1px solid rgba(6, 182, 212, 0.2); border-radius: 3px; padding: 0.2rem 0.5rem; font-size: 0.75rem; color: white;" />
+                </div>
+                <div class="chat-messages" id="chat-messages-3">
+                  <div class="chat-bubble system">
+                    <span class="chat-meta">Groq LPU System Log</span>
+                    <p>Connected to Groq Inference Engine. Enter a prompt below.</p>
+                  </div>
+                </div>
+                <div class="chat-input-area">
+                  <input type="text" id="chat-input-3" placeholder="Ask AI anything..." class="chat-input" />
+                  <button class="chat-send-btn" onclick="sendGroqMessage(3)">Send</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="page7">
+    <div class="p7-content">
+      <h2 class="p7-title">Thank You</h2>
+      <p class="p7-subtitle">End of Log</p>
+      <div class="attribution-box" style="margin: 1.5rem 0; padding: 1rem 2rem; max-width: 500px; background: linear-gradient(135deg, rgba(6, 182, 212, 0.05), rgba(30, 27, 75, 0.2)); border: 1px solid rgba(217, 70, 239, 0.15); border-radius: 4px;">
+        <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-primary); margin-bottom: 0.5rem; font-family: 'Inter', sans-serif; text-align: left;">
+          <strong>Project Transparency:</strong> The embedded Groq AI chatbot engine and approximately 70-75% of the aesthetic layouts/CSS structures were generated with AI assistance.
+        </p>
+        <p style="font-size: 0.75rem; color: var(--text-muted); font-family: 'Inter', sans-serif; font-style: italic; text-align: left;">
+          All architecture integration, core functionality loops, and system assembly were manually programmed to emphasize technical development priorities.
+        </p>
+      </div>
+      <div class="p7-divider"></div>
+      <a href="#page1" class="loop-back-btn" aria-label="Return to the beginning">
+        Back to Launchpad &#x21BA;
+      </a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
